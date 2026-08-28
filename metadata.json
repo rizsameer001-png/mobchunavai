@@ -1,0 +1,6 @@
+{
+  "name": "ChunavAi",
+  "description": "Production-ready ChunavAi Election Campaign OS mobile app with comprehensive PC-AC-Ward-Booth-Voter management, AI campaign tools, volunteers, tasks, and surveys.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
